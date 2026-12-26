@@ -1,0 +1,6 @@
+Initial release (v1.0.0) of Fosskit Messages:
+- Pure Black OLED, Dark, and Light themes with 6 accent palettes
+- Conversation inbox with search, unread badges, multi-select, pin, archive, and delete
+- Full chat view with Dual-SIM support and Fosskit Phone/Contacts integration
+- Incoming SMS notifications with Mark as Read, Inline Reply, and OTP Copy
+- Local JSON SMS backup and restore

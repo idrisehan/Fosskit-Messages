@@ -1,0 +1,11 @@
+Fosskit Messages is a clean, lightweight, and 100% offline open-source SMS app built with Kotlin and Jetpack Compose as part of the Fosskit suite.
+
+Features:
+- 100% Offline: No internet permission, no ads, no analytics, and no trackers.
+- OLED & Custom Themes: Pure Black OLED (#000000), Dark, and Light themes with 6 accent palettes.
+- Full SMS Support: Default SMS handler, Dual-SIM selector, search, multi-select, pin, archive, and unread badges.
+- Smart Notifications: Mark as read, inline reply, and one-tap OTP copy directly from notifications.
+- Local Backup & Restore: Export and import your SMS history as a local JSON file.
+- Fosskit Integration: Seamlessly opens Fosskit Contacts and Fosskit Phone.
+
+Licensed under GPL-3.0.
